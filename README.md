@@ -5,7 +5,7 @@
 
 Drop single local `.html` files into **OBS Studio → Sources → + → Browser (Local file)** — no external web servers, no green-screen chroma key, no ads, and safe for **monetized Twitch, YouTube, Kick & VTuber streams**.
 
-👉 **[Try Interactive Live Demos in Your Browser (EN)](https://studyhelperproject.github.io/trend-minigames/en/)** | **[日本語ライブデモ・BOOTH公式](https://studyhelperproject.github.io/trend-minigames/booth-demo/)**
+👉 **[⬇ 1-Click Download All Free Widgets (ZIP v1.0.0)](https://github.com/studyhelperproject/obs-browser-source-widgets/releases/latest/download/StreamTools_OBS_Widgets_FREE_v1.0.0.zip)** | **[Try Interactive Live Demos (EN)](https://studyhelperproject.github.io/trend-minigames/en/)** | **[日本語デモ・BOOTH公式](https://studyhelperproject.github.io/trend-minigames/booth-demo/)**
 
 ---
 
